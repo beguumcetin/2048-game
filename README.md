@@ -1,6 +1,6 @@
 # 2048 Oyunu
 
-Tarayıcıda çalışan 2048 oyunu. Kodu, Ubuntu sunucusunda çalışan bir yapay zekâ botuna Telegram'dan mesaj atılarak yazdırıldı.
+Bu proje, OpenClaw ve Telegram botu denemesi olarak basit bir oyunla başladı. Tarayıcıda çalışan bu 2048 oyununun kodu, Ubuntu sunucusundaki bota Telegram'dan mesaj atılarak yazdırıldı.
 
 **Oyna:** https://beguumcetin.github.io/2048-game/
 
